@@ -1,0 +1,33 @@
+npm init -y
+
+git init
+
+npx tsc --init
+    elegir y
+
+
+database
+
+usaremos el orm prisma
+
+npm install -D tsx
+
+npm install prisma@7 dotenv --save-dev
+
+npm install @prisma/client@7 @prisma/adapter-better-sqlite3
+
+npx prisma init
+
+npx prisma migrate dev --name init
+
+npx prisma generate
+
+npx prisma db push
+
+npm install @prisma/adapter-pg pg
+npm install -D @types/pg
+npm install @nestjs/config
+
+
+DATABASE_URL_LOCAL="postgresql://postgres:postgres@localhost:5499/nestdb?schema=public"
+

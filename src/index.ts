@@ -1,6 +1,6 @@
 import { prisma } from "./db.js";
 
-export async function handleUsersRequest(req: Request): Promise<Response> {
+export default async function handleUsersRequest(req: Request): Promise<Response> {
     try {
         if (req.method === "GET") {
             const users = await prisma.user.findMany({

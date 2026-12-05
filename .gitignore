@@ -8,3 +8,4 @@ node_modules
 .windsurf
 package-lock.json
 skills-lock.json
+.neon
